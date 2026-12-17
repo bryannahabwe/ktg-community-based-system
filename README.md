@@ -1,15 +1,31 @@
-KTG
-----
+# KTG member management
 
-KTG (Kebisoni Tumanyane Group) is a community based group whose purpose is to socialize
-and develop as abanyakebisoni but also to help in the development
-of Kebisoni Subcounty found in Rukungiri District
+[![CI](https://github.com/bryannahabwe/ktg-community-based-system/actions/workflows/ci.yml/badge.svg)](https://github.com/bryannahabwe/ktg-community-based-system/actions/workflows/ci.yml)
 
+An Odoo 14 app for KTG (Kebisoni Tumanyane Group), a community group in Kebisoni Subcounty, Rukungiri District,
+Uganda. Its members meet, support each other and help develop the area.
 
-KTG Community based system is help serve different objectives of the group including:
+The app replaces paper records. It keeps:
 
-1) To collect and store information about members information.
+- **Members**, each with an automatic KTG number
+- **Annual subscriptions**, with the year and the date of payment
+- **Drives**, which are collections to support a member, and what each person gave
+- **A PDF report** of one member's subscriptions and contributions
 
-2) To help in record keeping
+## Install it
 
-3) To store information about annual subscriptions and drives that members participate in.
+Copy the `ktg_app` folder into your Odoo 14 addons folder, restart Odoo, update the apps list and install
+"KTG Management Application".
+
+## Tests
+
+You need Docker. This installs the app in a temporary Odoo 14 and runs its tests:
+
+```bash
+./test.sh
+```
+
+## Limits
+
+Every internal Odoo user can read, change and delete all records. A group with several administrators would
+need separate roles first.
